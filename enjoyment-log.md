@@ -4,3 +4,9 @@
 * Setup 23 week plan for learning Graphics engineering, ML, Probabillity, Leetcode and Agentic engineering.
 * Installed Visual Studio/Code and accessory tools like Ubuntu for C++ development.
 * Nothing really to not here, mainly just setting up.
+
+### Day 2
+* Read rest of chapter 0 and 1.6, as well as the quiz.(Mainly about compilers and undefined/implementation defined behaviour.)
+* Implemented a small hello world program, had discussion with Claude around how preprocessing, compiler, linker and executable work with examples of the .i and .s files.
+* Learned a little around virtual memory and how C++ does not reset uninitiazlied value but leaves the previous value in memory the same.
+Enjoyment level: 3/5 - Pretty descent but wasn't in flow state or anything, best part was learning about the conceptually difficult parts, i.e. virtual memory and how OS handles mappings.
