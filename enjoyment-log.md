@@ -10,3 +10,8 @@
 * Implemented a small hello world program, had discussion with Claude around how preprocessing, compiler, linker and executable work with examples of the .i and .s files.
 * Learned a little around virtual memory and how C++ does not reset uninitiazlied value but leaves the previous value in memory the same.
 Enjoyment level: 3/5 - Pretty descent but wasn't in flow state or anything, best part was learning about the conceptually difficult parts, i.e. virtual memory and how OS handles mappings.
+
+### Day3
+* Read probabillity chapter 1 up to story proofs and did a small test with Claude. Found reading pages of material extremely boring and was fighting to continue. Enjoyment Level: 1/5
+
+However found doing exercises much more enjoyable: 4/5
