@@ -11,7 +11,11 @@
 * Learned a little around virtual memory and how C++ does not reset uninitiazlied value but leaves the previous value in memory the same.
 Enjoyment level: 3/5 - Pretty descent but wasn't in flow state or anything, best part was learning about the conceptually difficult parts, i.e. virtual memory and how OS handles mappings.
 
-### Day3
+### Day 3
 * Read probabillity chapter 1 up to story proofs and did a small test with Claude. Found reading pages of material extremely boring and was fighting to continue. Enjoyment Level: 1/5
 
 However found doing exercises much more enjoyable: 4/5
+
+### Day 4 
+* Rest of probabillity in chapter 1 + questions from Claude. Will need a few more practice questions to solidfy content.
+Enjoyment Level: 2.5/5. DIdn't enjoy solvling the questions as much as I would have thought.
