@@ -19,3 +19,4 @@ However found doing exercises much more enjoyable: 4/5
 ### Day 4 
 * Rest of probabillity in chapter 1 + questions from Claude. Will need a few more practice questions to solidfy content.
 Enjoyment Level: 2.5/5. DIdn't enjoy solvling the questions as much as I would have thought.
+* Also did 3/4 of week 1 leetcode questions. Enjoyment level: 4/5 most enjoyable so far, was practical but also conceptual.
