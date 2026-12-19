@@ -23,3 +23,7 @@ Enjoyment Level: 2.5/5. DIdn't enjoy solvling the questions as much as I would h
 
 ### Day 5
 * Finsihed of probabillity, found conceptually story proofs hard and the frustration lowered enjoyment from 3 -> 2.5: Enjoyment level 2.5/5
+
+### Day 6
+* Chapter 12 done on learn C++(Pointers and references), once again found reading a lot of material incredibly boring.
+Enjoyment Level: 1/5
