@@ -27,3 +27,6 @@ Enjoyment Level: 2.5/5. DIdn't enjoy solvling the questions as much as I would h
 ### Day 6
 * Chapter 12 done on learn C++(Pointers and references), once again found reading a lot of material incredibly boring.
 Enjoyment Level: 1/5
+
+### Day 7
+* Chapter 2 with an adjustment, less reading(condensed by Claude) and more quizes/in depth explanation when required. Enjoyed it much more. Enjoyment Level - 3.5/5.
