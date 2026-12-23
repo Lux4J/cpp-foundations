@@ -30,3 +30,6 @@ Enjoyment Level: 1/5
 
 ### Day 7
 * Chapter 2 with an adjustment, less reading(condensed by Claude) and more quizes/in depth explanation when required. Enjoyed it much more. Enjoyment Level - 3.5/5.
+
+### Day 8
+* Chapter 7, same as yesterday enjoyment level - 3.5/5
