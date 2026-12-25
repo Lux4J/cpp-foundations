@@ -33,3 +33,6 @@ Enjoyment Level: 1/5
 
 ### Day 8
 * Chapter 7, same as yesterday enjoyment level - 3.5/5
+
+### Day 9 
+* Java bank port, a lot more enjoyable didn't look at time once, enjoyment level: 4.5/5
